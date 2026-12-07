@@ -1,11 +1,8 @@
 {
-  "version": "1.10.3",
-  "version": "1.10.4",
+  "version": "1.10.5",
   "notes": [
-    "Fit to Stage memuat Focal terpilih ke area Stage dengan rasio, rotasi, dan jarak relatif yang tetap.",
-    "Membuka Look langsung menampilkan Focal miliknya di panel dan kanvas.",
-    "Kunci Look dan Kunci Stage diberi outline merah pada tombol dan kanvas."
-    "Fill to Stage memenuhi lebar dan tinggi area tujuan sambil menjaga rasio, rotasi, dan susunan Focal.",
-    "Fit to Stage memuat seluruh grup Focal di dalam area tujuan. Kedua tombol tersedia di inspector Looks."
+    "Fill per Slice membuat atau memakai kembali satu Focal untuk setiap slice terpilih, dengan rasio sumber terjaga.",
+    "Beberapa Look dapat dibuka sekaligus. Checkerboard Stage mengikuti Look yang terbuka dan menjadi patokan saat slice dipindah.",
+    "FFGL 1.16 membatasi hasil Fill per Slice ke slice pasangannya."
   ]
 }
