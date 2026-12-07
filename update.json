@@ -1,8 +1,11 @@
 {
   "version": "1.10.3",
+  "version": "1.10.4",
   "notes": [
     "Fit to Stage memuat Focal terpilih ke area Stage dengan rasio, rotasi, dan jarak relatif yang tetap.",
     "Membuka Look langsung menampilkan Focal miliknya di panel dan kanvas.",
     "Kunci Look dan Kunci Stage diberi outline merah pada tombol dan kanvas."
+    "Fill to Stage memenuhi lebar dan tinggi area tujuan sambil menjaga rasio, rotasi, dan susunan Focal.",
+    "Fit to Stage memuat seluruh grup Focal di dalam area tujuan. Kedua tombol tersedia di inspector Looks."
   ]
 }
