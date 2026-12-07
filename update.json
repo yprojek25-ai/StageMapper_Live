@@ -1,3 +1,9 @@
 {
-  "version": "1.9.9"
+  "version": "1.10.0",
+  "notes": [
+    "Snap per Slice memasang satu Focal untuk setiap slice aktif yang dipilih di Stage.",
+    "Focal yang sudah dipasangkan digunakan kembali saat Snap diulang.",
+    "Snap menghormati Kunci Rasio dan dapat diurungkan sekaligus dengan Ctrl+Z.",
+    "Catatan versi tersedia di menu File > Catatan Versi."
+  ]
 }
