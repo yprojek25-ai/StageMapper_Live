@@ -1,9 +1,8 @@
 {
-  "version": "1.10.2",
+  "version": "1.10.3",
   "notes": [
-    "Preview Window dan Spout punya tombol X, dan penutupan preview tidak lagi menunggu frame berikutnya.",
-    "Arrange, Flip, Cover, Extend, dan pengaturan transform dapat diterapkan ke beberapa Focal sekaligus.",
-    "Membuka daftar Focal langsung mengaktifkan Look tersebut. Pilih Semua Focal tersedia di panel Looks.",
-    "Sync Stage memperbarui Focal yang ditautkan melalui Snap saat slice dipindah atau diubah ukurannya."
+    "Fit to Stage memuat Focal terpilih ke area Stage dengan rasio, rotasi, dan jarak relatif yang tetap.",
+    "Membuka Look langsung menampilkan Focal miliknya di panel dan kanvas.",
+    "Kunci Look dan Kunci Stage diberi outline merah pada tombol dan kanvas."
   ]
 }
