@@ -1,9 +1,8 @@
 {
-  "version": "1.10.0",
+  "version": "1.10.1",
   "notes": [
-    "Snap per Slice memasang satu Focal untuk setiap slice aktif yang dipilih di Stage.",
-    "Focal yang sudah dipasangkan digunakan kembali saat Snap diulang.",
-    "Snap menghormati Kunci Rasio dan dapat diurungkan sekaligus dengan Ctrl+Z.",
-    "Catatan versi tersedia di menu File > Catatan Versi."
+    "Seleksi Stage dan Looks memakai garis putus-putus dan pegangan yang sama. Slice kini bisa diubah ukurannya dari sisi dan sudut.",
+    "Panel Stage, Guide, Looks, Preview Resolume, dan File memakai jarak antarkontrol yang lebih rapat.",
+    "Pemeriksaan data XML, preview Spout, dan penanganan parameter FFGL diperbaiki."
   ]
 }
